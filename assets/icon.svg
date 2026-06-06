@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- squircle: rounded-rect con raggio ~22.4% (approssimazione superellisse macOS) -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1b1d"/>
+      <stop offset="1" stop-color="#070d0e"/>
+    </linearGradient>
+  </defs>
+  <!-- margine di sicurezza: contenuto entro ~824x824, sfondo entro 100..924 -->
+  <rect x="100" y="100" width="824" height="824" rx="184" fill="url(#bg)"/>
+  <rect x="100" y="100" width="824" height="824" rx="184" fill="none"
+        stroke="#6df0d2" stroke-opacity="0.16" stroke-width="3"/>
+  <!-- righe giustificate (stessa larghezza), teal -->
+  <g fill="#6df0d2">
+    <rect x="270" y="330" width="484" height="46" rx="23"/>
+    <rect x="270" y="424" width="484" height="46" rx="23"/>
+    <rect x="270" y="518" width="484" height="46" rx="23"/>
+    <rect x="270" y="612" width="484" height="46" rx="23"/>
+  </g>
+  <!-- ultima riga a bandiera, oro -->
+  <rect x="270" y="706" width="282" height="46" rx="23" fill="#f7c873"/>
+</svg>

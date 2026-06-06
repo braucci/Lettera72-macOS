@@ -1,0 +1,3 @@
+pyobjc-core
+pyobjc-framework-Cocoa
+py2app
